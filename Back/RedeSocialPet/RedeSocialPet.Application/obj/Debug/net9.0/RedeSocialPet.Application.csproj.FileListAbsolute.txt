@@ -1,0 +1,17 @@
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\bin\Debug\net9.0\RedeSocialPet.Application.deps.json
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\bin\Debug\net9.0\RedeSocialPet.Application.dll
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\bin\Debug\net9.0\RedeSocialPet.Application.pdb
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\bin\Debug\net9.0\RedeSocialPet.Domain.dll
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\bin\Debug\net9.0\RedeSocialPet.Infraestrutura.dll
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\bin\Debug\net9.0\RedeSocialPet.Domain.pdb
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\bin\Debug\net9.0\RedeSocialPet.Infraestrutura.pdb
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\obj\Debug\net9.0\RedeSocialPet.Application.csproj.AssemblyReference.cache
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\obj\Debug\net9.0\RedeSocialPet.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\obj\Debug\net9.0\RedeSocialPet.Application.AssemblyInfoInputs.cache
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\obj\Debug\net9.0\RedeSocialPet.Application.AssemblyInfo.cs
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\obj\Debug\net9.0\RedeSocialPet.Application.csproj.CoreCompileInputs.cache
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\obj\Debug\net9.0\RedeSoci.CC43687C.Up2Date
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\obj\Debug\net9.0\RedeSocialPet.Application.dll
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\obj\Debug\net9.0\refint\RedeSocialPet.Application.dll
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\obj\Debug\net9.0\RedeSocialPet.Application.pdb
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Application\obj\Debug\net9.0\ref\RedeSocialPet.Application.dll

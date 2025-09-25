@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\RedeSocialPet.Domain\RedeSocialPet.Domain.csproj" />
+		<ProjectReference Include="..\RedeSocialPet.Infraestrutura\RedeSocialPet.Infraestrutura.csproj" />
+		<!-- REMOVER: <ProjectReference Include="RedeSocialPet.Application.csproj" /> -->
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
+		<PackageReference Include="MediatR" Version="13.0.0" />
+		<PackageReference Include="MediatR.Extensions.Microsoft.DependencyInjection" Version="11.1.0" />
+	</ItemGroup>
+
+</Project>

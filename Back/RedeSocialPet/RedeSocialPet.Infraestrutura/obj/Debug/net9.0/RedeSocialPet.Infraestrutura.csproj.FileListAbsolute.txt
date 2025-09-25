@@ -1,0 +1,17 @@
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\bin\Debug\net9.0\RedeSocialPet.Infraestrutura.deps.json
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\bin\Debug\net9.0\RedeSocialPet.Infraestrutura.runtimeconfig.json
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\bin\Debug\net9.0\RedeSocialPet.Infraestrutura.dll
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\bin\Debug\net9.0\RedeSocialPet.Infraestrutura.pdb
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\bin\Debug\net9.0\RedeSocialPet.Domain.dll
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\bin\Debug\net9.0\RedeSocialPet.Domain.pdb
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\obj\Debug\net9.0\RedeSocialPet.Infraestrutura.csproj.AssemblyReference.cache
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\obj\Debug\net9.0\RedeSocialPet.Infraestrutura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\obj\Debug\net9.0\RedeSocialPet.Infraestrutura.AssemblyInfoInputs.cache
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\obj\Debug\net9.0\RedeSocialPet.Infraestrutura.AssemblyInfo.cs
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\obj\Debug\net9.0\RedeSocialPet.Infraestrutura.csproj.CoreCompileInputs.cache
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\obj\Debug\net9.0\RedeSoci.D13E2A69.Up2Date
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\obj\Debug\net9.0\RedeSocialPet.Infraestrutura.dll
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\obj\Debug\net9.0\refint\RedeSocialPet.Infraestrutura.dll
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\obj\Debug\net9.0\RedeSocialPet.Infraestrutura.pdb
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\obj\Debug\net9.0\RedeSocialPet.Infraestrutura.genruntimeconfig.cache
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Infraestrutura\obj\Debug\net9.0\ref\RedeSocialPet.Infraestrutura.dll

@@ -1,0 +1,11 @@
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Domain\bin\Debug\net9.0\RedeSocialPet.Domain.deps.json
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Domain\bin\Debug\net9.0\RedeSocialPet.Domain.dll
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Domain\bin\Debug\net9.0\RedeSocialPet.Domain.pdb
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Domain\obj\Debug\net9.0\RedeSocialPet.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Domain\obj\Debug\net9.0\RedeSocialPet.Domain.AssemblyInfoInputs.cache
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Domain\obj\Debug\net9.0\RedeSocialPet.Domain.AssemblyInfo.cs
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Domain\obj\Debug\net9.0\RedeSocialPet.Domain.csproj.CoreCompileInputs.cache
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Domain\obj\Debug\net9.0\RedeSocialPet.Domain.dll
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Domain\obj\Debug\net9.0\refint\RedeSocialPet.Domain.dll
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Domain\obj\Debug\net9.0\RedeSocialPet.Domain.pdb
+C:\Users\LEONARDO\Documents\RedeSocialPet\RedeSocialPet.Domain\obj\Debug\net9.0\ref\RedeSocialPet.Domain.dll
